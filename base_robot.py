@@ -83,13 +83,12 @@ class BaseRobot:
         )
 
         _, angle_tol = self.rightAttachmentMotor.control.target_tolerances()
-        print("angle_tol", angle_tol)
-
+    
         while abs(self.rightAttachmentMotor.angle() - turn_angle) > angle_tol:
             if self.rightAttachmentMotor.stalled():
                 break
             # print(self.rightAttachmentMotor.speed(300))
-        self.rightAttachmentMotor.settings
+        
         self.rightAttachmentMotor.stop()
         # return
 

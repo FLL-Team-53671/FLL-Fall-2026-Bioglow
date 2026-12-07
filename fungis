@@ -1,0 +1,19 @@
+from base_robot import BaseRobot
+from current_robot import current_robot
+from pybricks.tools import wait
+from pybricks.parameters import (
+    Port,
+    Direction,
+    Axis,
+    Side,
+    Stop,
+    Color,
+    Button,
+    Icon,
+)
+def run(br: BaseRobot):
+    br.driveForDistance(930, 1000)
+    br.turnRightAttachmentMotor(-90, 300)
+    br.driveForDistance(-60, 1000)
+    br.turnRightAttachmentMotor(90, 300)
+    br.driveForDistance(-9000, 1000)
