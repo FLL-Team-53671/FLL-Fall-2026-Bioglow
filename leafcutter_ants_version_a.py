@@ -19,7 +19,7 @@ def run(br: BaseRobot):
     br.robot.arc(-80, 50)
     br.driveForDistance(610, 200)  # Stop.BRAKE, False)
     br.robot.turn(68)
-    br.robot.arc(2000, 12)
+    br.robot.arc(2000, 10)
     br.robot.turn(15)
     br.driveForDistance(160, 40)  # Stop.BRAKE, False)
     br.driveForDistance(-40, 200)
