@@ -8,7 +8,7 @@ import drone_mission
 import explodiong_seeds
 import leafcutter_ants_version_a
 import back_the_board
-import Flippy
+import test_flippy
 import trash_can
 
 while True:
@@ -27,6 +27,6 @@ while True:
     elif program == "7":
         back_the_board.run(r)
     elif program == "3":
-        Flippy.run(r)
+        test_flippy.run(r)
     elif program == "6":
         trash_can.run(r)
