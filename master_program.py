@@ -10,6 +10,7 @@ import leafcutter_ants_version_a
 import back_the_board
 import test_flippy
 import trash_can
+import new_seeds
 
 while True:
     program = hub_menu("x", "1", "2", "3", "4", "5", "6", "7")
@@ -23,7 +24,7 @@ while True:
     elif program == "1":
         drone_mission.run(r)
     elif program == "2":
-        explodiong_seeds.run(r)
+        new_seeds.run(r)
     elif program == "7":
         back_the_board.run(r)
     elif program == "3":
