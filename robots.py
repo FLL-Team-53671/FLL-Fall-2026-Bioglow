@@ -75,7 +75,7 @@ class PiRobot(BaseRobot):
         self.rightDriveMotor = Motor(Port.C)
 
         TIRE_DIAMETER = 62  # mm
-        AXLE_TRACK = 170  # distance between the wheels, mm
+        AXLE_TRACK = 150  # distance between the wheels, mm
         self.robot = DriveBase(
             self.leftDriveMotor,
             self.rightDriveMotor,
